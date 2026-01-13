@@ -1,0 +1,20 @@
+# 只向 GitHub 上传 .py / .sh 源码（以及本文件）
+*
+!*/
+!.gitignore
+!*.py
+!*.sh
+!*.toml
+!*.txt
+!*.md
+!*.sql
+!*.json
+!*.pt
+
+# 即便包含 .py/.sh 也不上传的目录/文件
+.py311/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+logs/
